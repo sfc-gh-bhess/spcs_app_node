@@ -1,4 +1,4 @@
-# Example Full-Stack Web App in Snowpark Container Services
+# Example Full-Stack Web App in Snowpark Container Services 
 This is a simple three-tiered web app that can be deployed
 in Snowpark Container Services. It queries the TPC-H 100 
 data set and returns the top sales clerks. The web app
